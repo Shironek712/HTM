@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="FtpServer" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Release">
+				<Option output="ftpserver" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-std=c++17" />
+					<Add option="-Wall" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="ws2_32" />
+				</Linker>
+			</Target>
+		</Build>
+		<Unit filename="cli.cpp" />
+		<Unit filename="cli.h" />
+		<Unit filename="ftpserver.cpp" />
+		<Unit filename="ftpserver.h" />
+		<Unit filename="ftpservercli.cpp" />
+		<Unit filename="ftpservercli.h" />
+		<Unit filename="ftpserverconfig.cpp" />
+		<Unit filename="ftpserverconfig.h" />
+		<Unit filename="ftpsession.cpp" />
+		<Unit filename="ftpsession.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="serverconfig.cpp" />
+		<Unit filename="serverconfig.h" />
+		<Unit filename="session.cpp" />
+		<Unit filename="session.h" />
+		<Unit filename="socket.cpp" />
+		<Unit filename="socket.h" />
+		<Unit filename="tcpserver.cpp" />
+		<Unit filename="tcpserver.h" />
+		<Unit filename="tcpserversocket.cpp" />
+		<Unit filename="tcpserversocket.h" />
+		<Unit filename="tcpsocket.cpp" />
+		<Unit filename="tcpsocket.h" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
